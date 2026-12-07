@@ -34,14 +34,14 @@ window.SENSE_LP = {
   evento: {
     nome: 'Projeto Uso Futuro — Vale no Mercado Central',
     data: 'A partir de 12/12',              // início do evento (sem horário)
-    premio: 'Uma bike Sense',               // o que está sendo sorteado
+    premio: 'Sense React Sport V1',               // o que está sendo sorteado
     sorteioData: '26/02/2027, às 11h',      // texto exibido na página (confirme o ano)
     local: 'Estande Vale · Projeto Uso Futuro',
     cidade: 'Mercado Central, Belo Horizonte',
     // Botão "Salvar a data do sorteio" (página de obrigado). Formato AAAA-MM-DD; vazio = botão oculto
     inicioISO: '',
     // Uma frase sobre o que a Sense leva ao estande (aparece na seção da marca):
-    papelSense: 'A Sense sorteia uma bicicleta entre todos os inscritos desta página.'
+    papelSense: 'A Sense sorteia uma Sense React Sport V1 entre todos os inscritos desta página.'
   },
 
   midia: {

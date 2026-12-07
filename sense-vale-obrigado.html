@@ -27,11 +27,11 @@
       <div>
         <p class="eyebrow">Inscrição no sorteio recebida</p>
         <h1 class="h1" id="h1">Tudo certo<span data-name-wrap hidden>, <em data-name></em></span>.</h1>
-        <p class="lead">Você está concorrendo ao sorteio de uma bike Sense. Guarde a data do sorteio e fique de olho nas nossas mensagens.</p>
+        <p class="lead">Você está concorrendo ao sorteio de uma Sense React Sport V1. Guarde a data do sorteio e fique de olho nas nossas mensagens.</p>
       </div>
       <div class="bib" aria-hidden="true">
         <i class="bib__hole"></i><i class="bib__hole"></i><i class="bib__hole"></i><i class="bib__hole"></i>
-        <span class="bib__top">Sorteio · Bike Sense</span>
+        <span class="bib__top">Sorteio · React Sport V1</span>
         <span class="bib__name" data-bib-name>Você</span>
         <span class="bib__bot"><span>Sense</span><span>Uso Futuro</span></span>
       </div>
@@ -163,7 +163,7 @@
     function ymd(d) { return d.getUTCFullYear() + ('0' + (d.getUTCMonth() + 1)).slice(-2) + ('0' + d.getUTCDate()).slice(-2); }
     var s = new Date(Date.UTC(p[0], p[1] - 1, p[2])), f = new Date(s.getTime() + 86400000);
     var loc = e.local + ', ' + e.cidade;
-    var title = 'Sorteio de uma bike Sense (Vale × Sense)', desc = 'Data do sorteio de uma bike Sense, ação Vale × Sense no Mercado Central.';
+    var title = 'Sorteio Sense React Sport V1 (Vale × Sense)', desc = 'Data do sorteio de uma Sense React Sport V1, ação Vale × Sense no Mercado Central.';
     $('[data-card-cal]').hidden = false;
     $('[data-next]').hidden = false;
 
@@ -192,7 +192,7 @@
     $('[data-card-share]').hidden = false;
     $('[data-next]').hidden = false;
     var url = C.withUtm(C.campanha.lpUrl, { source: 'convite', medium: 'compartilhar', campaign: C.campanha.utm.campaign });
-    var texto = 'Estou concorrendo a uma bike Sense no sorteio da Vale × Sense, no Mercado Central. Entra também!';
+    var texto = 'Estou concorrendo a uma Sense React Sport V1 no sorteio da Vale × Sense, no Mercado Central. Entra também!';
     $('[data-share]').addEventListener('click', function () {
       if (navigator.share) {
         navigator.share({ title: C.evento.nome, text: texto, url: url }).then(function () {
