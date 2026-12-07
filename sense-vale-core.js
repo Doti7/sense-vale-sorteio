@@ -57,7 +57,7 @@ window.SENSE_LP = {
   },
 
   form: {
-    endpoint: '',                           // COLE AQUI a URL do Apps Script (ver apps-script-planilha.gs)
+    endpoint: 'https://script.google.com/macros/s/AKfycbyb_IhfHNOTbY9-aBVUqN9ZmcNlSVbZVohpHOS_EmGGOBdFBGMA5h-UQdjvdobt4bIH/exec',                           // COLE AQUI a URL do Apps Script (ver apps-script-planilha.gs)
     contentType: 'text/plain;charset=utf-8',// evita "preflight" de CORS em webhooks. Troque p/ application/json se o destino exigir
     timeoutMs: 12000,
     thanksUrl: './sense-vale-obrigado.html',
